@@ -64,3 +64,5 @@ __pycache__/
 *.pyc
 run_log.txt
 .tmp/
+
+.firebase/

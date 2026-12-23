@@ -1,10 +1,10 @@
-import { resumeData } from "@/data/resume";
+import { resumeData } from "../data/resume";
 
 export default function Home() {
   const { personalInfo, experience, education, skills, projects } = resumeData;
 
   return (
-    <main className="mx-auto min-h-screen max-w-3xl bg-white px-6 py-12 text-slate-900">
+    <main className="mx-auto min-h-screen max-w-5xl bg-white px-6 py-12 text-slate-900">
       {/* Header */}
       <header className="mb-8 border-b border-slate-200 pb-8">
         <h1 className="text-3xl font-bold tracking-tight text-slate-950">
@@ -40,17 +40,17 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="underline decoration-slate-300 underline-offset-2 hover:text-slate-900"
               >
-                linkedin.com/in/koundinyap
+                LinkedIn
               </a>
             </li>
             <li>
               <a
-                href={`https://${personalInfo.github}`}
+                href={`https://github.com/koundinyapidaparthydev`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline decoration-slate-300 underline-offset-2 hover:text-slate-900"
               >
-                github.com/koundinyapidaparthy2
+                GitHub
               </a>
             </li>
           </ul>
@@ -65,6 +65,33 @@ export default function Home() {
         <p className="text-sm leading-relaxed text-slate-700">
           {personalInfo.summary}
         </p>
+      </section>
+
+      <section id="projects" className="mb-12">
+        <h2 className="mb-5 text-2xl font-bold tracking-tight">Selected projects</h2>
+        <div className="grid gap-5 md:grid-cols-2">
+          {projects.map((project, index) => (
+            <article key={project.id} className="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+              <div className="flex items-center justify-between gap-4">
+                <h3 className="text-2xl font-bold tracking-tight">{project.name}</h3>
+                <span aria-hidden="true" className="font-mono text-sm text-teal-800">0{index + 1}</span>
+              </div>
+              <p className="mt-1 font-medium text-teal-800">{project.description}</p>
+              <ul className="my-5 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-700 marker:text-teal-600">
+                {project.points.map(point => <li key={point}>{point}</li>)}
+              </ul>
+              <p className="mt-auto text-xs font-medium leading-6 text-slate-600">{project.stack.join(" · ")}</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                {project.website && <a href={project.website.url} target="_blank" rel="noopener noreferrer"
+                  aria-label={`Live demo of ${project.name}`}
+                  className="rounded-lg bg-teal-800 px-4 py-3 text-sm font-semibold text-white hover:bg-teal-950">Live demo ↗</a>}
+                <a href={project.github} target="_blank" rel="noopener noreferrer"
+                  aria-label={`${project.name} on GitHub`}
+                  className="rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm font-semibold hover:border-teal-800">GitHub ↗</a>
+              </div>
+            </article>
+          ))}
+        </div>
       </section>
 
       {/* Experience */}
@@ -128,41 +155,6 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* Projects */}
-      <section className="mb-8">
-        <h2 className="mb-4 text-lg font-bold uppercase tracking-wide text-slate-950">
-          Projects
-        </h2>
-        <ul className="space-y-5">
-          {projects.map((project) => (
-            <li key={project.id}>
-              <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
-                <h3 className="font-semibold text-slate-900">
-                  {project.name}
-                </h3>
-                <span className="text-sm text-slate-500">{project.date}</span>
-              </div>
-              <p className="text-sm text-slate-700">{project.description}</p>
-              <p className="mt-1 text-sm text-slate-600">
-                <span className="font-medium text-slate-700">Stack:</span>{" "}
-                {project.stack.join(", ")}
-              </p>
-              {project.github && (
-                <p className="mt-1 text-sm">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline decoration-slate-300 underline-offset-2 hover:text-slate-900"
-                  >
-                    {project.github.replace(/^https:\/\//, "")}
-                  </a>
-                </p>
-              )}
-            </li>
-          ))}
-        </ul>
-      </section>
     </main>
   );
 }

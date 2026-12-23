@@ -255,87 +255,92 @@ export const resumeData: Resume = {
 
   projects: [
     {
-      id: "project-100x",
-      name: "100x",
-      stack: [
+      "id": "project-100x",
+      "name": "100x",
+      "description": "AI ticket delegation",
+      "date": "Aug 2026 – Present",
+      "stack": [
         "TypeScript",
+        "React",
+        "Vite",
+        "Express"
+      ],
+      "points": [
+        "Built a ticket workflow that routes engineering tasks to AI and sends sensitive work directly to people.",
+        "Masked personal data before drafting and logged each step in an audit trail.",
+        "Gave reviewers controls to edit, approve or reject drafts before handoff."
+      ],
+      "website": {
+        "url": "https://kp-100x-demo.web.app",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/100x"
+    },
+    {
+      "id": "project-codebird",
+      "name": "Codebird",
+      "description": "Code review and evaluation",
+      "date": "Sep 2026 – Present",
+      "stack": [
         "Next.js",
-        "Node.js",
-        "React Native",
-        "PostgreSQL",
-        "Redis",
-        "OpenAI",
-        "GCP",
-      ],
-      date: "Aug 2026 – Present",
-      description:
-        "Work delegation platform for engineering teams. Configurable automated passes on tickets with manager triage, security policies, and audit trails.",
-      points: [
-        "Configurable AI-first pass on tickets with manager triage and policy-driven model/cloud selection.",
-        "Multi-layer PII firewall keeps customer data safe before it reaches any model.",
-        "Web control plane plus mobile manager app for board-native delegation and audit.",
-      ],
-      github: "https://github.com/koundinyapidaparthydev/100x",
-    },
-    {
-      id: "project-codebird",
-      name: "Codebird",
-      stack: [
         "TypeScript",
-        "Next.js 14",
-        "Express.js",
         "PostgreSQL",
-        "Prisma",
-        "Redis",
-        "OpenAI GPT-4",
-        "Socket.io",
-        "Docker",
+        "Redis"
       ],
-      date: "Sep 2026 – Present",
-      description:
-        "Code review tool that analyzes commits and uploaded workspaces, scores quality, and surfaces actionable findings.",
-      points: [
-        "Plan-driven read-only tool calls (read_file, grep, lint, git_diff) for safe code review.",
-        "Bull/Redis job queue with eval runner that scores labeled fixtures for precision/recall.",
-        "Next.js dashboard with real-time WebSocket notifications and a warm, bird-inspired UI.",
+      "points": [
+        "Queued reviews in Redis and stored findings in PostgreSQL for later inspection.",
+        "Restricted file searches, lint checks and Git diffs to the review workspace.",
+        "Matched all 16 must-fix labels across 20 curated examples with no false alarms in the deterministic benchmark."
       ],
-      github: "https://github.com/koundinyapidaparthydev/codebird",
+      "website": {
+        "url": "https://kp-codebird-demo.web.app",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/codebird"
     },
     {
-      id: "project-max",
-      name: "Max",
-      stack: [
-        "Next.js 14",
-        "TypeScript",
-        "Firebase",
-        "Gemini AI",
-        "React Native",
+      "id": "project-asklytics",
+      "name": "Asklytics",
+      "description": "Product analytics Q&A",
+      "date": "Sep 2026 – Present",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "WebAssembly"
+      ],
+      "points": [
+        "Ranked tables and metrics by relevance to each product question.",
+        "Ran read-only SQL in the browser and showed the query alongside its results.",
+        "Verified 18 questions across 66 phrasings against separate reference queries on synthetic data."
+      ],
+      "website": {
+        "url": "https://kp-asklytics-demo.web.app",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/Asklytics"
+    },
+    {
+      "id": "project-hackerproof",
+      "name": "HackerProof",
+      "description": "Security evidence reviews",
+      "date": "",
+      "stack": [
+        "React",
+        "JavaScript",
         "Node.js",
-        "GCP",
+        "Firebase"
       ],
-      date: "Jan 2025 – May 2025",
-      description:
-        "Job application automation platform that tailors resumes, writes cover letters, and auto-fills forms across web, extension, desktop, and mobile.",
-      points: [
-        "AI resume and cover letter generation tailored to job descriptions.",
-        "Browser extension auto-detects and fills application forms on LinkedIn, Indeed, Greenhouse, and Lever.",
-        "Multi-platform architecture: web, Chrome extension, desktop, and mobile apps backed by Firebase/GCP.",
+      "points": [
+        "Shipped a public workspace for reviewing security records and documenting missing evidence.",
+        "Compared releases to show which checks changed, even when the overall score stayed flat.",
+        "Turned findings into prioritized actions and downloadable reports."
       ],
-      github: "https://github.com/koundinyapidaparthydev/Max",
-    },
-    {
-      id: "project-asklytics",
-      name: "Asklytics",
-      stack: ["Python", "FastAPI", "SQLite", "Docker", "OpenAI"],
-      date: "Sep 2026 – Present",
-      description:
-        "Analytics Q&A tool that retrieves metrics from a catalog, writes sandboxed SQL, and scores answers against a golden eval set.",
-      points: [
-        "In-process TF-IDF retrieval over a YAML metric catalog — no hosted vector DB required.",
-        "Sandboxed SQLite execution rejects writes and scores answers with exact result-set matching.",
-        "Works demo-ready without API keys; optional OpenAI for model-generated SQL.",
-      ],
-      github: "https://github.com/koundinyapidaparthydev/Asklytics",
-    },
+      "website": {
+        "url": "https://hacker-proof-7ba1a.web.app",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/hacker-proof-testing"
+    }
   ],
 };
