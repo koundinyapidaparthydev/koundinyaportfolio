@@ -26,3 +26,8 @@ fs.writeFileSync(out+"/index.html",`<!doctype html><html lang="en"><head>
 <link rel="stylesheet" href="/portfolio.css"></head><body>${markup}</body></html>`);
 fs.writeFileSync("build/render/styles.css","@tailwind base; @tailwind utilities;");
 execFileSync("node_modules/.bin/tailwindcss",["-i","build/render/styles.css","--content","app/page.tsx","-o",out+"/portfolio.css","--minify"],{stdio:"inherit"});
+fs.appendFileSync(out+"/portfolio.css",fs.readFileSync("app/folio.css"));
+fs.mkdirSync(out+"/work",{recursive:true});
+for(const name of ["100x","codebird","asklytics","hackerproof"]){
+  fs.copyFileSync("public/work/"+name+".jpg",out+"/work/"+name+".jpg");
+}
