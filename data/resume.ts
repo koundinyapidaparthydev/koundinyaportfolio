@@ -10,7 +10,7 @@ export const resumeData: Resume = {
     github: "github.com/koundinyapidaparthy2",
     portfolio: "koundinyapidaparthy.com",
     summary:
-      "Software engineer with experience building scalable web applications, APIs, and cloud-based products. Proficient in React, Next.js, Node.js, TypeScript, and cloud platforms (AWS, GCP)."
+      "Software engineer building web products and AI-assisted developer tools with React, TypeScript, Node.js, and cloud platforms. I focus on clear workflows, safe integrations, and results people can review."
   },
 
   education: [
@@ -257,21 +257,24 @@ export const resumeData: Resume = {
     {
       "id": "project-100x",
       "name": "100x",
-      "description": "AI ticket delegation",
+      "description": "An AI-assisted engineering review demo that turns a public GitHub issue into a reviewable change proposal.",
       "date": "Aug 2026 – Present",
       "stack": [
         "TypeScript",
         "React",
         "Vite",
-        "Express"
+        "Firebase",
+        "Cloudflare Workers",
+        "Google Cloud",
+        "Vertex AI"
       ],
       "points": [
-        "Built a ticket workflow that routes engineering tasks to AI and sends sensitive work directly to people.",
-        "Masked personal data before drafting and logged each step in an audit trail.",
-        "Gave reviewers controls to edit, approve or reject drafts before handoff."
+        "Built a GitHub issue intake and sharing preview so people can inspect context before AI review.",
+        "Designed a compact live run view for repository inspection, build checks, and independent diff review.",
+        "Shows proposed changes, checks, and changed files for human review; the demo does not push to GitHub."
       ],
       "website": {
-        "url": "https://kp-100x-demo.web.app",
+        "url": "https://kp-100x-demo.web.app/demo",
         "text": "Live demo"
       },
       "github": "https://github.com/koundinyapidaparthydev/100x"
@@ -323,24 +326,50 @@ export const resumeData: Resume = {
     {
       "id": "project-hackerproof",
       "name": "HackerProof",
-      "description": "Security evidence reviews",
-      "date": "",
+      "description": "A read-only website evidence review that summarizes a public page and suggests defensive next steps.",
+      "date": "Dec 2026 – Present",
       "stack": [
         "React",
         "JavaScript",
-        "Node.js",
-        "Firebase"
+        "Firebase",
+        "Cloudflare Workers",
+        "Cloud Run",
+        "Vertex AI"
       ],
       "points": [
-        "Shipped a public workspace for reviewing security records and documenting missing evidence.",
-        "Compared releases to show which checks changed, even when the overall score stayed flat.",
-        "Turned findings into prioritized actions and downloadable reports."
+        "Captures bounded evidence from a public HTTPS page and shows what the browser collected.",
+        "Applies sharing rules and secret checks before a user approves a summary for AI review.",
+        "Presents findings for human review; it does not certify a site's security."
       ],
       "website": {
-        "url": "https://hacker-proof-7ba1a.web.app",
+        "url": "https://hacker-proof-7ba1a.web.app/#/live-review",
         "text": "Live demo"
       },
       "github": "https://github.com/koundinyapidaparthydev/hacker-proof-testing"
+    },
+    {
+      "id": "project-voice-support",
+      "name": "Voice Support",
+      "description": "A document-grounded voice support prototype for guided customer troubleshooting.",
+      "date": "Dec 2026 – Present",
+      "stack": [
+        "React Native",
+        "Expo",
+        "OpenAI Realtime",
+        "WebRTC",
+        "PDF"
+      ],
+      "points": [
+        "Supports Markdown and PDF troubleshooting guides, including local PDF text extraction.",
+        "Builds a WebRTC voice session flow with optional camera snapshots for visual context.",
+        "The web preview is live; real voice sessions need the server-side OpenAI key configured."
+      ],
+      "website": {
+        "url": "https://voice-support-demo.pages.dev",
+        "text": "Web preview"
+      },
+      "github": "",
+      "image": ""
     }
   ],
 };
