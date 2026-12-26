@@ -10,7 +10,7 @@ export const resumeData: Resume = {
     github: "github.com/koundinyapidaparthy2",
     portfolio: "koundinyapidaparthy.com",
     summary:
-      "Software engineer with experience building scalable web applications, APIs, and cloud-based products. Proficient in React, Next.js, Node.js, TypeScript, and cloud platforms (AWS, GCP)."
+      "Software engineer building web products and AI-assisted developer tools with React, TypeScript, Node.js, and cloud platforms. I focus on clear workflows, safe integrations, and results people can review."
   },
 
   education: [
@@ -255,87 +255,121 @@ export const resumeData: Resume = {
 
   projects: [
     {
-      id: "project-100x",
-      name: "100x",
-      stack: [
+      "id": "project-100x",
+      "name": "100x",
+      "description": "An AI-assisted engineering review demo that turns a public GitHub issue into a reviewable change proposal.",
+      "date": "Aug 2026 – Present",
+      "stack": [
         "TypeScript",
-        "Next.js",
-        "Node.js",
-        "React Native",
-        "PostgreSQL",
-        "Redis",
-        "OpenAI",
-        "GCP",
-      ],
-      date: "Aug 2026 – Present",
-      description:
-        "Work delegation platform for engineering teams. Configurable automated passes on tickets with manager triage, security policies, and audit trails.",
-      points: [
-        "Configurable AI-first pass on tickets with manager triage and policy-driven model/cloud selection.",
-        "Multi-layer PII firewall keeps customer data safe before it reaches any model.",
-        "Web control plane plus mobile manager app for board-native delegation and audit.",
-      ],
-      github: "https://github.com/koundinyapidaparthydev/100x",
-    },
-    {
-      id: "project-codebird",
-      name: "Codebird",
-      stack: [
-        "TypeScript",
-        "Next.js 14",
-        "Express.js",
-        "PostgreSQL",
-        "Prisma",
-        "Redis",
-        "OpenAI GPT-4",
-        "Socket.io",
-        "Docker",
-      ],
-      date: "Sep 2026 – Present",
-      description:
-        "Code review tool that analyzes commits and uploaded workspaces, scores quality, and surfaces actionable findings.",
-      points: [
-        "Plan-driven read-only tool calls (read_file, grep, lint, git_diff) for safe code review.",
-        "Bull/Redis job queue with eval runner that scores labeled fixtures for precision/recall.",
-        "Next.js dashboard with real-time WebSocket notifications and a warm, bird-inspired UI.",
-      ],
-      github: "https://github.com/koundinyapidaparthydev/codebird",
-    },
-    {
-      id: "project-max",
-      name: "Max",
-      stack: [
-        "Next.js 14",
-        "TypeScript",
+        "React",
+        "Vite",
         "Firebase",
-        "Gemini AI",
-        "React Native",
-        "Node.js",
-        "GCP",
+        "Cloudflare Workers",
+        "Google Cloud",
+        "Vertex AI"
       ],
-      date: "Jan 2025 – May 2025",
-      description:
-        "Job application automation platform that tailors resumes, writes cover letters, and auto-fills forms across web, extension, desktop, and mobile.",
-      points: [
-        "AI resume and cover letter generation tailored to job descriptions.",
-        "Browser extension auto-detects and fills application forms on LinkedIn, Indeed, Greenhouse, and Lever.",
-        "Multi-platform architecture: web, Chrome extension, desktop, and mobile apps backed by Firebase/GCP.",
+      "points": [
+        "Built a GitHub issue intake and sharing preview so people can inspect context before AI review.",
+        "Designed a compact live run view for repository inspection, build checks, and independent diff review.",
+        "Shows proposed changes, checks, and changed files for human review; the demo does not push to GitHub."
       ],
-      github: "https://github.com/koundinyapidaparthydev/Max",
+      "website": {
+        "url": "https://kp-100x-demo.web.app/demo",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/100x"
     },
     {
-      id: "project-asklytics",
-      name: "Asklytics",
-      stack: ["Python", "FastAPI", "SQLite", "Docker", "OpenAI"],
-      date: "Sep 2026 – Present",
-      description:
-        "Analytics Q&A tool that retrieves metrics from a catalog, writes sandboxed SQL, and scores answers against a golden eval set.",
-      points: [
-        "In-process TF-IDF retrieval over a YAML metric catalog — no hosted vector DB required.",
-        "Sandboxed SQLite execution rejects writes and scores answers with exact result-set matching.",
-        "Works demo-ready without API keys; optional OpenAI for model-generated SQL.",
+      "id": "project-codebird",
+      "name": "Codebird",
+      "description": "Code review and evaluation",
+      "date": "Sep 2026 – Present",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis"
       ],
-      github: "https://github.com/koundinyapidaparthydev/Asklytics",
+      "points": [
+        "Queued reviews in Redis and stored findings in PostgreSQL for later inspection.",
+        "Restricted file searches, lint checks and Git diffs to the review workspace.",
+        "Matched all 16 must-fix labels across 20 curated examples with no false alarms in the deterministic benchmark."
+      ],
+      "website": {
+        "url": "https://kp-codebird-demo.web.app",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/codebird"
     },
+    {
+      "id": "project-asklytics",
+      "name": "Asklytics",
+      "description": "Product analytics Q&A",
+      "date": "Sep 2026 – Present",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "WebAssembly"
+      ],
+      "points": [
+        "Ranked tables and metrics by relevance to each product question.",
+        "Ran read-only SQL in the browser and showed the query alongside its results.",
+        "Verified 18 questions across 66 phrasings against separate reference queries on synthetic data."
+      ],
+      "website": {
+        "url": "https://kp-asklytics-demo.web.app",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/Asklytics"
+    },
+    {
+      "id": "project-hackerproof",
+      "name": "HackerProof",
+      "description": "A read-only website evidence review that summarizes a public page and suggests defensive next steps.",
+      "date": "Dec 2026 – Present",
+      "stack": [
+        "React",
+        "JavaScript",
+        "Firebase",
+        "Cloudflare Workers",
+        "Cloud Run",
+        "Vertex AI"
+      ],
+      "points": [
+        "Captures bounded evidence from a public HTTPS page and shows what the browser collected.",
+        "Applies sharing rules and secret checks before a user approves a summary for AI review.",
+        "Presents findings for human review; it does not certify a site's security."
+      ],
+      "website": {
+        "url": "https://hacker-proof-7ba1a.web.app/#/live-review",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/hacker-proof-testing"
+    },
+    {
+      "id": "project-voice-support",
+      "name": "Voice Support",
+      "description": "A document-grounded voice support prototype for guided customer troubleshooting.",
+      "date": "Dec 2026 – Present",
+      "stack": [
+        "React Native",
+        "Expo",
+        "OpenAI Realtime",
+        "WebRTC",
+        "PDF"
+      ],
+      "points": [
+        "Supports Markdown and PDF troubleshooting guides, including local PDF text extraction.",
+        "Builds a WebRTC voice session flow with optional camera snapshots for visual context.",
+        "The web preview is live; real voice sessions need the server-side OpenAI key configured."
+      ],
+      "website": {
+        "url": "https://voice-support-demo.pages.dev",
+        "text": "Web preview"
+      },
+      "github": "",
+      "image": ""
+    }
   ],
 };

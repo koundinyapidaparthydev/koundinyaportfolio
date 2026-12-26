@@ -7,7 +7,7 @@
     "linkedin": "linkedin.com/in/koundinyap",
     "github": "github.com/koundinyapidaparthy2",
     "portfolio": "koundinyapidaparthy.com",
-    "summary": "Software engineer with experience building scalable web applications, APIs, and cloud-based products. Proficient in React, Next.js, Node.js, TypeScript, and cloud platforms (AWS, GCP)."
+    "summary": "Software engineer building web products and AI-assisted developer tools with React, TypeScript, Node.js, and cloud platforms. I focus on clear workflows, safe integrations, and results people can review."
   },
   "education": [
     {
@@ -50,8 +50,16 @@
         "Mentored two junior engineers through weekly 1:1s, code review culture, and pair programming sessions, accelerating their onboarding by 30%."
       ],
       "technologies": [
-        "Next.js 14", "TypeScript", "React Server Components", "WebSockets",
-        "Redis", "GraphQL", "Apollo", "AWS CDK", "ECS Fargate", "GitHub Actions"
+        "Next.js 14",
+        "TypeScript",
+        "React Server Components",
+        "WebSockets",
+        "Redis",
+        "GraphQL",
+        "Apollo",
+        "AWS CDK",
+        "ECS Fargate",
+        "GitHub Actions"
       ]
     },
     {
@@ -70,8 +78,15 @@
         "Collaborated with the design team to translate Figma prototypes into pixel-perfect, accessible (WCAG 2.1 AA) React components using Framer Motion for micro-interactions."
       ],
       "technologies": [
-        "React", "Zustand", "Tailwind CSS", "NextAuth.js",
-        "Node.js", "Express", "MongoDB Atlas", "Jest", "Framer Motion"
+        "React",
+        "Zustand",
+        "Tailwind CSS",
+        "NextAuth.js",
+        "Node.js",
+        "Express",
+        "MongoDB Atlas",
+        "Jest",
+        "Framer Motion"
       ]
     },
     {
@@ -91,8 +106,16 @@
         "Participated in on-call rotation, triaging and resolving P1/P2 incidents for the ticketing platform with an average MTTR of under 25 minutes."
       ],
       "technologies": [
-        "React", "Redux", "GraphQL", "Node.js", "TypeScript",
-        "MongoDB", "DynamoDB", "Stripe", "LaunchDarkly", "AWS Lambda"
+        "React",
+        "Redux",
+        "GraphQL",
+        "Node.js",
+        "TypeScript",
+        "MongoDB",
+        "DynamoDB",
+        "Stripe",
+        "LaunchDarkly",
+        "AWS Lambda"
       ]
     },
     {
@@ -111,8 +134,14 @@
         "Collaborated in an Agile/Scrum environment with two-week sprints, participating in daily standups, sprint planning, and retrospectives."
       ],
       "technologies": [
-        "React", "Material UI", "Storybook", "React Query",
-        "Google Workspace APIs", "JavaScript", "CSS3", "Webpack"
+        "React",
+        "Material UI",
+        "Storybook",
+        "React Query",
+        "Google Workspace APIs",
+        "JavaScript",
+        "CSS3",
+        "Webpack"
       ]
     }
   ],
@@ -120,57 +149,142 @@
     {
       "id": "skill-languages",
       "title": "Languages",
-      "skills": ["JavaScript (ES2022+)", "TypeScript", "Python", "Java", "HTML5", "CSS3", "SQL", "GraphQL"]
+      "skills": [
+        "JavaScript (ES2022+)",
+        "TypeScript",
+        "Python",
+        "Java",
+        "HTML5",
+        "CSS3",
+        "SQL",
+        "GraphQL"
+      ]
     },
     {
       "id": "skill-frontend",
       "title": "Frontend",
-      "skills": ["React", "Next.js", "React Native", "Redux", "Zustand", "Framer Motion", "Tailwind CSS", "Material UI", "shadcn/ui", "Storybook", "Webpack", "Vite"]
+      "skills": [
+        "React",
+        "Next.js",
+        "React Native",
+        "Redux",
+        "Zustand",
+        "Framer Motion",
+        "Tailwind CSS",
+        "Material UI",
+        "shadcn/ui",
+        "Storybook",
+        "Webpack",
+        "Vite"
+      ]
     },
     {
       "id": "skill-backend",
       "title": "Backend",
-      "skills": ["Node.js", "Express.js", "GraphQL (Apollo Server)", "REST APIs", "WebSockets", "NextAuth.js", "Prisma", "Redis"]
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "GraphQL (Apollo Server)",
+        "REST APIs",
+        "WebSockets",
+        "NextAuth.js",
+        "Prisma",
+        "Redis"
+      ]
     },
     {
       "id": "skill-databases",
       "title": "Databases",
-      "skills": ["MongoDB", "PostgreSQL", "DynamoDB", "MySQL", "Firebase Firestore", "BigTable", "Redis"]
+      "skills": [
+        "MongoDB",
+        "PostgreSQL",
+        "DynamoDB",
+        "MySQL",
+        "Firebase Firestore",
+        "BigTable",
+        "Redis"
+      ]
     },
     {
       "id": "skill-cloud",
       "title": "Cloud & DevOps",
-      "skills": ["AWS (EC2, Lambda, S3, DynamoDB, CDK, API Gateway, ECS, IAM)", "GCP (GCS, BigTable, Cloud Build, Cloud Run)", "GitHub Actions", "Docker", "Terraform", "Vercel", "Netlify", "CI/CD Pipelines"]
+      "skills": [
+        "AWS (EC2, Lambda, S3, DynamoDB, CDK, API Gateway, ECS, IAM)",
+        "GCP (GCS, BigTable, Cloud Build, Cloud Run)",
+        "GitHub Actions",
+        "Docker",
+        "Terraform",
+        "Vercel",
+        "Netlify",
+        "CI/CD Pipelines"
+      ]
     },
     {
       "id": "skill-testing",
       "title": "Testing",
-      "skills": ["Jest", "React Testing Library", "Cypress", "Vitest", "Playwright"]
+      "skills": [
+        "Jest",
+        "React Testing Library",
+        "Cypress",
+        "Vitest",
+        "Playwright"
+      ]
     },
     {
       "id": "skill-tools",
       "title": "Tools & Practices",
-      "skills": ["Git / GitHub", "Jira", "Figma", "Postman", "LaunchDarkly", "Stripe", "Agile / Scrum", "Code Review", "System Design"]
+      "skills": [
+        "Git / GitHub",
+        "Jira",
+        "Figma",
+        "Postman",
+        "LaunchDarkly",
+        "Stripe",
+        "Agile / Scrum",
+        "Code Review",
+        "System Design"
+      ]
     }
   ],
   "projects": [
     {
       "id": "project-100x",
       "name": "100x",
-      "stack": ["TypeScript", "Next.js", "Node.js", "React Native", "PostgreSQL", "Redis", "OpenAI", "GCP"],
-      "date": "Aug 2026 – Present",
-      "description": "Work delegation platform for engineering teams. Configurable automated passes on tickets with manager triage, security policies, and audit trails.",
-      "points": [
-        "Configurable AI-first pass on tickets with manager triage and policy-driven model/cloud selection.",
-        "Multi-layer PII firewall keeps customer data safe before it reaches any model.",
-        "Web control plane plus mobile manager app for board-native delegation and audit."
+      "stack": [
+        "TypeScript",
+        "React",
+        "Firebase",
+        "Cloudflare Workers",
+        "Google Cloud",
+        "Vertex AI"
       ],
-      "github": "https://github.com/koundinyapidaparthydev/100x"
+      "date": "Aug 2026 – Present",
+      "description": "An AI-assisted engineering review demo that turns a public GitHub issue into a reviewable change proposal.",
+      "points": [
+        "Built a GitHub issue intake and sharing preview so people can inspect context before AI review.",
+        "Designed a compact run view for repository inspection, build checks, and independent diff review.",
+        "Shows proposed changes and checks for human review; the demo does not push to GitHub."
+      ],
+      "github": "https://github.com/koundinyapidaparthydev/100x",
+      "website": {
+        "url": "https://kp-100x-demo.web.app/demo",
+        "text": "Live demo"
+      }
     },
     {
       "id": "project-codebird",
       "name": "Codebird",
-      "stack": ["TypeScript", "Next.js 14", "Express.js", "PostgreSQL", "Prisma", "Redis", "OpenAI GPT-4", "Socket.io", "Docker"],
+      "stack": [
+        "TypeScript",
+        "Next.js 14",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma",
+        "Redis",
+        "OpenAI GPT-4",
+        "Socket.io",
+        "Docker"
+      ],
       "date": "Sep 2026 – Present",
       "description": "Code review tool that analyzes commits and uploaded workspaces, scores quality, and surfaces actionable findings.",
       "points": [
@@ -183,7 +297,15 @@
     {
       "id": "project-max",
       "name": "Max",
-      "stack": ["Next.js 14", "TypeScript", "Firebase", "Gemini AI", "React Native", "Node.js", "GCP"],
+      "stack": [
+        "Next.js 14",
+        "TypeScript",
+        "Firebase",
+        "Gemini AI",
+        "React Native",
+        "Node.js",
+        "GCP"
+      ],
       "date": "Jan 2025 – May 2025",
       "description": "Job application automation platform that tailors resumes, writes cover letters, and auto-fills forms across web, extension, desktop, and mobile.",
       "points": [
@@ -196,7 +318,13 @@
     {
       "id": "project-asklytics",
       "name": "Asklytics",
-      "stack": ["Python", "FastAPI", "SQLite", "Docker", "OpenAI"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Docker",
+        "OpenAI"
+      ],
       "date": "Sep 2026 – Present",
       "description": "Analytics Q&A tool that retrieves metrics from a catalog, writes sandboxed SQL, and scores answers against a golden eval set.",
       "points": [
@@ -205,6 +333,52 @@
         "Works demo-ready without API keys; optional OpenAI for model-generated SQL."
       ],
       "github": "https://github.com/koundinyapidaparthydev/Asklytics"
+    },
+    {
+      "id": "project-hackerproof",
+      "name": "HackerProof",
+      "stack": [
+        "React",
+        "Firebase",
+        "Cloudflare Workers",
+        "Cloud Run",
+        "Vertex AI"
+      ],
+      "date": "Dec 2026 – Present",
+      "description": "A read-only website evidence review that summarizes public pages and suggests defensive next steps.",
+      "points": [
+        "Captures bounded evidence from a public HTTPS page and shows what the browser collected.",
+        "Applies sharing rules and secret checks before a user approves a summary for AI review.",
+        "Presents findings for human review; it does not certify a site's security."
+      ],
+      "website": {
+        "url": "https://hacker-proof-7ba1a.web.app/#/live-review",
+        "text": "Live demo"
+      },
+      "github": "https://github.com/koundinyapidaparthydev/hacker-proof-testing"
+    },
+    {
+      "id": "project-voice-support",
+      "name": "Voice Support",
+      "stack": [
+        "React Native",
+        "Expo",
+        "OpenAI Realtime",
+        "WebRTC",
+        "PDF"
+      ],
+      "date": "Dec 2026 – Present",
+      "description": "A document-grounded voice support prototype for guided customer troubleshooting.",
+      "points": [
+        "Supports Markdown and PDF troubleshooting guides, including local PDF text extraction.",
+        "Builds a WebRTC voice session flow with optional camera snapshots for visual context.",
+        "The web preview is live; real voice sessions need the server-side OpenAI key configured."
+      ],
+      "website": {
+        "url": "https://voice-support-demo.pages.dev",
+        "text": "Web preview"
+      },
+      "github": ""
     }
   ]
 }
