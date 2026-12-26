@@ -79,7 +79,7 @@ export default function Home() {
                       <a className="preview" href={demo?.url} target="_blank" rel="noopener noreferrer">
                         {/* Screenshot: replace public/work/<lowercase name>.jpg to update it. */}
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={project.image || `/work/${project.name.toLowerCase()}.jpg`} width="1100" height="720" alt={`Open ${project.name} demo`} loading={index ? "lazy" : "eager"} decoding="async" />
+                        <img src={`${process.env.NEXT_PUBLIC_GITHUB_PAGES === "1" ? "/koundinyaportfolio" : ""}${project.image || `/work/${project.name.toLowerCase()}.jpg`}`} width="1100" height="720" alt={`Open ${project.name} demo`} loading={index ? "lazy" : "eager"} decoding="async" />
                       </a>
                     ) : (
                       <div className="placeholder" aria-hidden="true">
