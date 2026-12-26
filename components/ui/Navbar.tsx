@@ -13,7 +13,7 @@ export default function Navbar() {
 
         <div className="flex flex-wrap gap-4 text-sm text-slate-600">
           <a
-            href="mailto:koundinyapidaparthy@gmail.com"
+            href="mailto:koundinyapdev@gmail.com"
             className="hover:text-slate-900 hover:underline"
           >
             Email

@@ -3,7 +3,7 @@ import type { Resume } from "@/types/resume";
 export const resumeData: Resume = {
   personalInfo: {
     name: "Koundinya Pidaparthy",
-    email: "koundinyapidaparthy@gmail.com",
+    email: "koundinyapdev@gmail.com",
     phone: "551-229-8660",
     location: "Thousand Oaks, CA",
     linkedin: "linkedin.com/in/koundinyap",
